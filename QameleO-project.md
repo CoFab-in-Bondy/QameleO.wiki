@@ -5,8 +5,7 @@ This new device is based on (i) low-cost technology making it possible to plan f
 
 
 Vous pouvez retrouver la totalité de ce projet sur notre site http://cofab-in-bondy.fr/
-
-![the first QameleO station](/images/qameleo.jpg)
+[[/images/qameleo.jpg]]
 
 # Credits
 
