@@ -1,3 +1,3 @@
-![](./images/logo/qameleo.png)
-![](./images/logo/ird.png)
+<img src="./images/logo/qameleo.png" height="50px"/>
+<img src="./images/logo/ird.png" height="50px"/>
 
