@@ -8,6 +8,10 @@ Vous pouvez retrouver la totalité de ce projet sur notre site http://cofab-in-b
 
 <img src="./images/qameleo.jpg"/>
 
+# Make a QameleO by Yourself
+
+Qameleo is an Open source environmental measurement station for air quality that can be built by yourself inside Fablabs.
+
 # Credits
 
 Merci à Nicolas et surtout Guillian pour leur travail acharné !
