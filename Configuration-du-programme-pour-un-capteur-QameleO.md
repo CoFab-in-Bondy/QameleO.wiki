@@ -150,7 +150,7 @@ Dans le fichier QameleO_hard_conf.h : <br>
 ### // 4 - Configuration Humidity & Temperature Sensor
 
 La 4ème rubrique permet de configurer notre capteur d'humidité et de température. Pour prélever l'humidité et la température il existe 2 capteurs et ils ne se configurent pas entièrement de la même manière. <br>
-`#define HUMIDITY_TEMP_SWITCH_PIN ` : <il manque une explication ici>
+`#define HUMIDITY_TEMP_SWITCH_PIN ` : pour configurer la broche par laquelle le courant pour le capteur passe.
 
 Cette rubrique a aussi deux sous parties : <br>
     - // 4.1 - DHT22_Sensor : cette partie permet de configurer le capteur DHT qui serait relié à la carte Arduino. <br>
