@@ -181,15 +181,15 @@ exemple : <br>
 Dans le fichier QameleO_hard_conf.h : <br>
 > //4.2 - SHT35_Sensor <br>
 >   #ifdef ARDUINO_SAMD_VARIANT_COMPLIANCE <br>
->     #define SDAPIN  20 <br>
->     #define SCLPIN  21 <br>
->     #define RSTPIN  7 <br>
->     #define SERIAL SerialUSB <br>
+>     &nbsp;&nbsp;#define SDAPIN  20 <br>
+>     &nbsp;&nbsp;#define SCLPIN  21 <br>
+>     &nbsp;&nbsp;#define RSTPIN  7 <br>
+>     &nbsp;&nbsp;#define SERIAL SerialUSB <br>
 >   #else <br>
->     #define SDAPIN  A4 <br>
->     #define SCLPIN  A5 <br>
->     #define RSTPIN  2 <br>
->     #define SERIAL Serial <br>
+>     &nbsp;&nbsp;#define SDAPIN  A4 <br>
+>     &nbsp;&nbsp;#define SCLPIN  A5 <br>
+>     &nbsp;&nbsp;#define RSTPIN  2 <br>
+>     &nbsp;&nbsp;#define SERIAL Serial <br>
 >   #endif 
 
 ### 5 - Configuration Dust Sensor
