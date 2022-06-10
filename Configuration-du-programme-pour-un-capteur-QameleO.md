@@ -3,7 +3,7 @@
 
 Ce fichier configure les éléments généraux du capteur, comme son nom, les modules présents à l'intérieur, les différents fichiers de sauvegarde...
 
-### // 1 - DEFINE THE NAME OF THE QameleO ACCORDING to the DATABASE
+### 1 - DEFINE THE NAME OF THE QameleO ACCORDING to the DATABASE
 
 Pour être sûr que les données envoyées par le capteur soit bien sauvegardé sur le serveur il faut donner le même nom au capteur que celui qui lui est accordé sur le serveur. Pour cela nous avons un define dans la première rubrique du fichier QameleO_conf.h pour configurer le nom. <br>
 `#define SENSOR_NAME ""` : pour configurer le nom du capteur.
@@ -17,7 +17,7 @@ Dans le fichier QameleO_conf.h :
 
 <br>
 
-### // 2 - DEFINE QameleO INTERNAL COMPONENTS
+### 2 - DEFINE QameleO INTERNAL COMPONENTS
 
 Tous les capteurs QameleO n'ont pas les même composants à l'intérieur c'est pourquoi il est important de définir quels composants sont présents.
 Pour ce faire, il suffit de décommenter la ligne si nous avons ce composant là ou de commenter la ligne si nous n'avons pas ce composant ci. <br>
@@ -37,7 +37,7 @@ Dans le fichier QameleO_conf.h :
 
 <br>
 
-### // 3 - DEFINE log system
+### 3 - DEFINE log system
 
 Les données ne sont pas seulement envoyées au serveur, elles sont aussi sauvegardées en local sur une carte SD. La 3ème rubrique contient les noms des fichiers qui seront utilisés dans la sauvegarde des données. <br>
 `#define FILE_NAME_LOG "datalog.csv"` :  datalog.csv contient toutes les données prélevées par le capteur et envoyées au serveur. <br>
@@ -46,7 +46,7 @@ Les données ne sont pas seulement envoyées au serveur, elles sont aussi sauveg
 
 <br>
 
-### // 4 - DEFINE GSM Connection
+### 4 - DEFINE GSM Connection
 
 Les données sont envoyées au serveur par GSM. Pour que les données se transmettent bien il est important d'avoir une carte SIM. <br>
 `#define GSM_PIN_CODE ""` : pour configurer le code pin de la carte SIM. <br>
@@ -68,7 +68,7 @@ Dans le fichier QameleO_conf.h :
 
 <br>
 
-### // 5 - DEFINE Period time
+### 5 - DEFINE Period time
 
 Afin d'éviter de prendre des mesures et d'envoyer en continue il existe pour ça des temps de mesures. Trois temps sont pris en compte. <br>
 `#define MEASURE_PERIOD ` :  pour configurer la fréquence à laquelle le capteur va prélever les données. Le temps est en minutes. <br>
@@ -86,7 +86,7 @@ Dans le fichier QameleO_conf.h :
 
 <br>
 
-### // 6 - DEFINE REBOOT DELAY
+### 6 - DEFINE REBOOT DELAY
 
 En cas de problème le capteur redémarrera de lui-même. Mais afin qu'il ne redémarre pas dès qu'il rencontre un problème nous pouvons décider du nombre de tentatives à effectuer avant le redémarrage. <br>
 `#define REBOOT_DELAY ` : pour configurer le nombre de tentatives.
@@ -104,7 +104,7 @@ Dans le fichier QameleO_conf.h :
 
 Ce fichier de configuration est en lien avec les branchements des modules présents sur le capteur. Il permet en autres d'indiquer la broche sur laquelle est branché un module.
 
-### // 1 - Configuration GSM
+### 1 - Configuration GSM
 
 La 1er rubrique permet de configurer la partie GSM du capteur QameleO. <br>
 `#define GSM_OFF ` : pour configurer la broche sur laquelle est montée OFF. <br>
@@ -119,7 +119,7 @@ Il est possible que la carte SIM n’a pas été entièrement configurer dans le
 `#define CALL_TARGET ""` : <br>
 `#define NETWORK_REGISTER_TIMEOUT 60000L` : Si NETWORK_REGISTER_TIMEOUT n'a pas été définie, permet de configurer le délais de connexion.
 
-### // 2 - Configuration Fan
+### 2 - Configuration Fan
 
 La 2ème rubrique est là pour configurer le ventilateur. <br>
 `#define FAN_CONTROL_PIN ` : pour configurer la broche sur laquelle est branché le ventilateur. <br>
@@ -134,7 +134,7 @@ Dans le fichier QameleO_hard_conf.h : <br>
 
 <br>
 
-### // 3 - Configuration SD
+### 3 - Configuration SD
 
 La 3ème rubrique permet de configurer le lecteur de carte SD. <br>
 `#define SD_CONTROL_PIN ` : pour configurer la broche sur laquelle est branché le lecteur de carte SD.
@@ -147,16 +147,16 @@ Dans le fichier QameleO_hard_conf.h : <br>
 
 <br>
 
-### // 4 - Configuration Humidity & Temperature Sensor
+### 4 - Configuration Humidity & Temperature Sensor
 
 La 4ème rubrique permet de configurer notre capteur d'humidité et de température. Pour prélever l'humidité et la température il existe 2 capteurs et ils ne se configurent pas entièrement de la même manière. <br>
 `#define HUMIDITY_TEMP_SWITCH_PIN ` : pour configurer la broche par laquelle le courant pour le capteur passe.
 
 Cette rubrique a aussi deux sous parties : <br>
-    - // 4.1 - DHT22_Sensor : cette partie permet de configurer le capteur DHT qui serait relié à la carte Arduino. <br>
-    - // 4.2 - SHT35_Sensor : cette partie permet de configurer le capteur SHT35 qui serait relié à la carte Arduino.
+    - 4.1 - DHT22_Sensor : cette partie permet de configurer le capteur DHT qui serait relié à la carte Arduino. <br>
+    - 4.2 - SHT35_Sensor : cette partie permet de configurer le capteur SHT35 qui serait relié à la carte Arduino.
 
-#### // 4.1 - DHT22_Sensor
+#### 4.1 - DHT22_Sensor
 
 `#define DHT11_PIN ` : pour configurer la broche sur laquelle est branché le capteur DHT. <br>
 `#define DHTTYPE ` : pour configurer le type de capteur DHT.
@@ -170,7 +170,7 @@ Dans le fichier QameleO_hard_conf.h : <br>
 
 <br>
 
-#### // 4.2 - SHT35_Sensor
+#### 4.2 - SHT35_Sensor
 
 `#define SDAPIN ` : pour configurer la broche sur laquelle est montée SDA. <br>
 `#define SCLPIN ` : pour configurer la broche sur laquelle est montée SCL. <br>
@@ -179,19 +179,20 @@ Dans le fichier QameleO_hard_conf.h : <br>
 
 exemple : <br>
 Dans le fichier QameleO_hard_conf.h : <br>
-> #ifdef ARDUINO_SAMD_VARIANT_COMPLIANCE <br>
->   #define SDAPIN  20 <br>
->   #define SCLPIN  21 <br>
->   #define RSTPIN  7 <br>
->   #define SERIAL SerialUSB <br>
-> #else <br>
->   #define SDAPIN  A4 <br>
->   #define SCLPIN  A5 <br>
->   #define RSTPIN  2 <br>
->   #define SERIAL Serial <br>
-> #endif 
+> //4.2 - SHT35_Sensor <br>
+>   #ifdef ARDUINO_SAMD_VARIANT_COMPLIANCE <br>
+>     #define SDAPIN  20 <br>
+>     #define SCLPIN  21 <br>
+>     #define RSTPIN  7 <br>
+>     #define SERIAL SerialUSB <br>
+>   #else <br>
+>     #define SDAPIN  A4 <br>
+>     #define SCLPIN  A5 <br>
+>     #define RSTPIN  2 <br>
+>     #define SERIAL Serial <br>
+>   #endif 
 
-### // 5 - Configuration Dust Sensor
+### 5 - Configuration Dust Sensor
 
 La 5ème rubrique permet de configurer le capteur de particules. <br>
 `#define PMS_CONTROL_PIN ` : pour configurer la broche sur laquelle est montée le capteur de particules. <br>
