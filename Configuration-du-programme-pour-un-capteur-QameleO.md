@@ -70,7 +70,7 @@ Dans le fichier QameleO_conf.h :
 
 ### 5 - DEFINE Period time
 
-Afin d'éviter de prendre des mesures et d'envoyer en continue il existe pour ça des temps de mesures. Trois temps sont pris en compte. <br>
+Afin d'éviter de prendre des mesures et d'envoyer en continue il existe pour ça des temps de mesures. Trois temps existent. <br>
 `#define MEASURE_PERIOD ` :  pour configurer la fréquence à laquelle le capteur va prélever les données. Le temps est en minutes. <br>
 `#define SEND_PERIOD ` :  pour configurer la fréquence à laquelle le capteur va envoyer les données qu'il a pris. Le temps est en minutes. <br>
 `#define RECEIVE_UNIXTIME_PERIOD ` :  pour configurer la fréquence à laquelle le capteur veut écouter le serveur qui envoie l'Unix time. Le temps est en minutes.
