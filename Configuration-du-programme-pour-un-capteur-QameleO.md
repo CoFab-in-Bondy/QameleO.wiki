@@ -56,7 +56,7 @@ Les données sont envoyées au serveur par GSM. Pour que les données se transme
 `#define GSM_MQTT_BROKER ""` : pour définir l'adresse de serveur où il faut envoyer les données.
 
 exemple : <br>
-Sur notre capteur nous avons une carte SIM orange avec pour code pin 0000 et nous voulons l'envoyer le serveur vmpams.ird.fr . <br>
+Sur notre capteur nous avons une carte SIM orange avec pour code pin 0000 et nous voulons envoyer les donnnées sur le serveur vmpams.ird.fr . <br>
 Dans le fichier QameleO_conf.h :
 > // 4 - DEFINE GSM Connection
 >
